@@ -1,0 +1,17 @@
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 1521px) {
+  .image-section {
+    display: none !important;
+  }
+
+  .form-section {
+    width: 100% !important;
+  }
+}

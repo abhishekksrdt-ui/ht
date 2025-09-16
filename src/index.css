@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+.main-color-background {
+  background-color: #704ca4;
+}
+
+.main-color-text {
+  color: #704ca4;
+}
+
+.shadow {
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.main-shadow{
+ box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.custom-pagination .swiper-pagination-bullet {
+  @apply w-3 h-3 border-2 border-gray-400 rounded-full bg-transparent cursor-pointer;
+}
+
+.custom-pagination .swiper-pagination-bullet-active {
+  @apply border-[#704ca4] bg-[#704ca4]; /* Purple active dot */
+}
+
+@theme {
+ 
+  --breakpoint-ui: 1450px;
+}
+
+@theme {
+ 
+  --breakpoint-loginImage: 1500px;
+}
+@theme {
+ 
+  --breakpoint-instructorBp: 360px;
+}
